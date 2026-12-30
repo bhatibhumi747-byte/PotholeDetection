@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "789533745845",
+    "project_id": "roadvision-ai-6f843",
+    "storage_bucket": "roadvision-ai-6f843.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:789533745845:android:e003ef0e3f54c300cb54fc",
+        "android_client_info": {
+          "package_name": "com.example.potholedetection"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU-4arRrL3QUEaV82Nq8qsDvM4bkkxMBQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
